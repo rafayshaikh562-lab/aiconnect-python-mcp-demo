@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Connect + Python MCP Server Demo</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 16px;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    h1 { font-size: 1.5rem; margin-bottom: 0.4rem; }
+    p { color: #475569; margin-bottom: 1.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Python Streamable HTTP MCP + TensorPass AI Connect</h1>
+  <p>Zero-dependency Python MCP backend exposing custom automation tools directly to <code>&lt;aiconnect-chat&gt;</code>.</p>
+
+  <aiconnect-chat
+    variant="inline"
+    mcp="/api/mcp"
+    heading="Ask about our Python automation modules"
+    system="You are a helpful technical assistant. Use the search_automation_modules tool to answer questions accurately."
+    suggestions='["Show all automation modules", "Which module handles lead validation?", "Any FinTech API workflows?"]'
+    credit>
+  </aiconnect-chat>
+</body>
+</html>
